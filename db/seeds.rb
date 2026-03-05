@@ -11,10 +11,10 @@ products.each do |row|
   category = Category.find_or_create_by(name: row['category'])
 
   Product.create!(
-    title: row['title'],
+    title: row['name'],
     description: row['description'],
     price: row['price'],
-    stock_quantity: row['stock_quantity'],
+    stock_quantity: row['stock quantity'],  # note the space!
     category: category
   )
 end
